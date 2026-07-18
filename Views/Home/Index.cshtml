@@ -1,0 +1,234 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container-fluid">
+
+    <!-- HOME -->
+    <section id="home" class="py-5">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h1 class="display-4 fw-bold">
+                    Krister Gonzales
+                </h1>
+
+                <h3 class="text-primary">
+                    Aspiring Full Stack Web Developer
+                </h3>
+
+                <p class="lead">
+                    Welcome to my personal portfolio website. I am passionate
+                    about web development and software engineering.
+                </p>
+
+                <a href="#projects" class="btn btn-primary me-2">
+                    View Projects
+                </a>
+
+                <a href="#contact" class="btn btn-outline-dark">
+                    Contact Me
+                </a>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <img src="https://i.ibb.co/jkWtHRT9/Tsunami-by-hokusai-19th-century.jpg"
+                     class="img-fluid rounded-circle shadow"
+                     alt="Profile">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="py-5">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am currently pursuing a Bachelor of Science in Information
+            Technology and enjoy developing websites and applications.
+        </p>
+
+        <p>
+            My goal is to become a Full Stack Developer while continuously
+            learning modern technologies. My hobbies include programming,
+            gaming, and exploring new software.
+        </p>
+
+        <h4>Educational Background</h4>
+
+        <ul>
+            <li>Bachelor of Science in Information Technology</li>
+        </ul>
+
+        <h4>Career Goals</h4>
+
+        <ul>
+            <li>Become a Professional Software Developer</li>
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="py-5">
+
+        <h2 class="mb-4">Skills</h2>
+
+        <div class="row">
+
+            <div class="col-md-6 col-lg-3 mb-4">
+
+                <div class="card h-100">
+
+                    <div class="card-body">
+
+                        <h5>Programming Languages</h5>
+
+                        <p>C#, Java, Python</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-4">
+
+                <div class="card h-100">
+
+                    <div class="card-body">
+
+                        <h5>Web Technologies</h5>
+
+                        <p>HTML, CSS, Bootstrap, ASP.NET MVC</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-4">
+
+                <div class="card h-100">
+
+                    <div class="card-body">
+
+                        <h5>Databases</h5>
+
+                        <p>SQL Server, MySQL</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3 mb-4">
+
+                <div class="card h-100">
+
+                    <div class="card-body">
+
+                        <h5>Development Tools</h5>
+
+                        <p>Visual Studio, VS Code, GitHub</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="py-5">
+
+        <h2 class="mb-4">Projects</h2>
+
+        <div class="row">
+
+            @for (int i = 1; i <= 3; i++)
+            {
+            <div class="col-lg-4 mb-4">
+
+                <div class="card h-100 shadow">
+
+                    <img src="https://i.ibb.co/YBRfBhH8/images-12.jpg"
+                         class="card-img-top"
+                         alt="Project">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Project @i
+                        </h5>
+
+                        <p class="card-text">
+                            Sample project description.
+                        </p>
+
+                        <p>
+                            <strong>Technologies:</strong>
+                            ASP.NET MVC, Bootstrap
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            View Details
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            }
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="py-5">
+
+        <h2>Contact</h2>
+
+        <p><strong>Email:</strong> kristergonzales3@gmail.com</p>
+
+        <p><strong>Mobile:</strong> +63 999 9999 999</p>
+
+        <p><strong>GitHub:</strong> github.com/krister</p>
+
+        <p><strong>LinkedIn:</strong> linkedin.com/in/krister</p>
+
+        <p><strong>Facebook:</strong> facebook.com/krister</p>
+
+        <button class="btn btn-success">
+            Download Resume
+        </button>
+
+    </section>
+
+</div>
